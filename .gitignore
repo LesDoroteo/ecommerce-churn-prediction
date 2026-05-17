@@ -1,0 +1,33 @@
+# Entorno virtual
+venv/
+env/
+.conda/
+
+# Datos — nunca a GitHub
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+*.parquet
+
+# Credenciales y secretos
+.env
+kaggle.json
+.kaggle/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python compilado
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Modelos pesados
+models/*.pkl
+models/*.joblib
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
